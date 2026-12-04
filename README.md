@@ -12,3 +12,12 @@
 你想更新的时候，解压缩一下就行了
 
 code is entirely done by Gemini 4 Neon so wtfpl
+
+## 使用 Web UI
+
+ln -s $HOME/.gemini/antigravity-cli/antigravity-oauth-token $HOME/jetski-standalone-oauth-token
+
+```
+AGY_ENABLE_HUB=1 agy --hub
+```
+
